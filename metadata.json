@@ -1,0 +1,6 @@
+{
+  "name": "Metro Dash",
+  "description": "High-definition 3D endless subway runner with unique character abilities and smooth mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
